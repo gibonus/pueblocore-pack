@@ -1,0 +1,11 @@
+{
+    "version":  "0.1.9",
+    "notes":  "Ahora se llama FakeKarmaland.",
+    "pub_date":  "2026-11-30T19:49:28Z",
+    "platforms":  {
+                      "windows-x86_64":  {
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSU3R3TnJWektQNDVQSGhCcWVMVDdJUHYxSURKUDlwZkRjZDVEYlBEK1BpdlQvMUZHcFV4M2hKOFk4QTV6cGJiRldzdWlUT0lnN0lYcW5saFdycVBrUUVaYnF1QjJVZ0FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDMwMDQ0CWZpbGU6UHVlYmxvQ29yZSBMYXVuY2hlcl8wLjEuOV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjkKbm02T1BDekdaY3phN1YwMEhIYWNjNU9RVE1RSkp0ZE5uVTBJTWxyT2hwQU5JVFUvQ1VzakJ2TWVFT3NPRlo0enRxWGNIZjl1L1g2SE1QSDRLR09uRFE9PQo=",
+                                             "url":  "https://raw.githubusercontent.com/gibonus/pueblocore-pack/main/launcher/PuebloCore-Launcher_0.1.9_x64-setup.exe"
+                                         }
+                  }
+}
