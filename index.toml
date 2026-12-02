@@ -255,8 +255,8 @@ hash = "232ed0efcbdd96c2c5b7d8e760eea930f45753ac2244cedba6c06f9e033fe701"
 metafile = true
 
 [[files]]
-file = "mods/pueblocore-0.20.3.jar"
-hash = "dd9e3ca0785866d746ae5b5829d3286782ee47da9a3f0f1bc83d76ca43e16c24"
+file = "mods/pueblocore-0.20.4.jar"
+hash = "baf6ecb31d0526d6a43e649a87eddebcc34b5c2e0281a2f17a0c6cdc912020ea"
 
 [[files]]
 file = "mods/resourceful-config.pw.toml"
