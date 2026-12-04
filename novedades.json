@@ -1,6 +1,11 @@
 [
     {
         "date":  "2026-12-04",
+        "title":  "Estadísticas para el alcalde",
+        "body":  "Actualización obligatoria del pack (0.1.33). El alcalde tiene una sección nueva en el panel, Estadísticas: entradas y salidas de la tesorería por concepto, comercio y lo más vendido, reparto del dinero, actividad de los vecinos, justicia y un simulador de impuestos y sueldos."
+    },
+    {
+        "date":  "2026-12-04",
         "title":  "Monos y nueva receta del mostrador",
         "body":  "Actualización obligatoria del pack (0.1.32). Los monos que saltan (Elokosa) se pueden domesticar: de día, agáchate y dales bayas o sandía (1 de cada 4 intentos). Te siguen, y con la mano vacía les dices que se queden o que te sigan. El mostrador de tienda tiene receta nueva: losa, cartel y losa arriba; tablón, cofre y tablón debajo (la antigua fabricaba un escritorio). Las criaturas coleccionables aparecen el doble de a menudo al explorar."
     },
