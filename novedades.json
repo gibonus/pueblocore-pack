@@ -1,5 +1,10 @@
 [
     {
+        "date":  "2026-12-02",
+        "title":  "Arreglos en misiones y fama",
+        "body":  "Las misiones de llegar a un sitio («Al fondo del mundo», «Hasta la cumbre», «Entra en el Nether»...) ahora piden 1 vez; las que estaban en 1/2 se completan al volver a ir. Matar a un jugador quita fama y paga indemnización también si muere por otra cosa en plena pelea (caída, lava, veneno...): cuenta el último jugador que le hizo daño."
+    },
+    {
         "date":  "2026-11-25",
         "title":  "Pack 0.1.27",
         "body":  "Actualización obligatoria del pack. Mejoras internas y preparativos para las fiestas."
