@@ -1,6 +1,11 @@
 [
     {
         "date":  "2026-12-04",
+        "title":  "Arreglo de la tecla G",
+        "body":  "La G volvía a abrir el menú de grupos del chat de voz en vez del panel del pueblo. Ahora se corrige sola cada vez que abres el juego. Los grupos del chat de voz siguen en el menú de la V."
+    },
+    {
+        "date":  "2026-12-04",
         "title":  "Ocultar la armadura",
         "body":  "Nuevo mod Armor Hider: puedes ocultar o hacer transparente cada pieza de tu armadura y se ve tu skin, aunque la sigues llevando puesta. Cada uno puede elegir ver la armadura real de los demás (Otros jugadores: Vanilla). En combate la armadura se ve siempre. Se configura en Opciones \u003e Armor Hider. Hace falta actualizar el pack."
     },
