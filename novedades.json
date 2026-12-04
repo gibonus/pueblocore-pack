@@ -1,6 +1,11 @@
 [
     {
         "date":  "2026-12-04",
+        "title":  "Obras públicas",
+        "body":  "Nueva sección en G \u003e Mercado \u003e Obras. El alcalde abre obras con un fondo de la tesorería y hasta 3 vecinos se apuntan a construirlas. El material lo pone la obra, solo se puede colocar en su zona y al terminar el fondo se reparte según los bloques puestos. Cualquiera puede aportar dinero o bloques. Romper un edificio público terminado genera una denuncia. Hace falta actualizar el pack."
+    },
+    {
+        "date":  "2026-12-04",
         "title":  "Estadísticas para el alcalde",
         "body":  "Actualización obligatoria del pack (0.1.33). El alcalde tiene una sección nueva en el panel, Estadísticas: entradas y salidas de la tesorería por concepto, comercio y lo más vendido, reparto del dinero, actividad de los vecinos, justicia y un simulador de impuestos y sueldos."
     },
