@@ -1,12 +1,12 @@
 name = "PuebloCore"
 author = "Dani"
-version = "0.1.39"
+version = "0.1.40"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "2799e09f4367929eb397d60a629d2d149de262b0c5e1e3b6e133ab79ba8104e3"
+hash = "50ff788acf53b42d89db7d8f7f13c10074639bc3bba57ca94f37e6e965c113c0"
 
 [versions]
 minecraft = "1.21.1"
