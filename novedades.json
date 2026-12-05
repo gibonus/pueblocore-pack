@@ -1,5 +1,10 @@
 [
     {
+        "date":  "2026-12-05",
+        "title":  "Esposas, juicios y modo creativo del alcalde",
+        "body":  "Esposas: con el detenido esposado, clic derecho para llevarlo contigo o soltarlo; agachado + clic derecho para quitarle las esposas. En G \u003e Policía hay botones para llevarlo al juzgado o a la cárcel. Los juicios ya se pueden fijar a cualquier hora, con minutos. El alcalde tiene un modo creativo para construir (/pueblo creativo): solo bloques de construcción, con su inventario guardado aparte; al entrar y al salir se avisa en el chat."
+    },
+    {
         "date":  "2026-12-04",
         "title":  "Arreglo de la tecla G",
         "body":  "La G volvía a abrir el menú de grupos del chat de voz en vez del panel del pueblo. Ahora se corrige sola cada vez que abres el juego. Los grupos del chat de voz siguen en el menú de la V."
