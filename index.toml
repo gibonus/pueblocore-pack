@@ -260,8 +260,13 @@ hash = "232ed0efcbdd96c2c5b7d8e760eea930f45753ac2244cedba6c06f9e033fe701"
 metafile = true
 
 [[files]]
-file = "mods/pueblocore-0.23.1.jar"
-hash = "380e66fe23b2551ddd2e08947bfef63a74f243a40520612b83b991d36775b706"
+file = "mods/pueblocore-0.24.0.jar"
+hash = "41efa0a3a2392594804a0d6540302f66323a57686af3975c26b3edbaaa3f9ef4"
+
+[[files]]
+file = "mods/reconnectible-chains.pw.toml"
+hash = "8f607abf7d744c7e2b28e100ee4b033da7aff88319a120af5be9d1965e2c1b1e"
+metafile = true
 
 [[files]]
 file = "mods/resourceful-config.pw.toml"
@@ -324,6 +329,11 @@ hash = "aba95d9a82a7cedda4c0ce936ead9c764d0ffbc10483f0648d022213df7bb703"
 metafile = true
 
 [[files]]
+file = "mods/yacl.pw.toml"
+hash = "539f362e9e192cf3b2813e0dfdfc51a5e6814129c6e82a9733842529beea6242"
+metafile = true
+
+[[files]]
 file = "mods/yungs-api.pw.toml"
 hash = "dde31f05114c72cb2f58e522417487730b872e456f77fdd02c032c9235791f6c"
 metafile = true
@@ -356,4 +366,9 @@ metafile = true
 [[files]]
 file = "mods/zannaghs-armor-hider.pw.toml"
 hash = "9dbf7149304de4196d229b550247828f15915928b8b5a10091fb06c87a029dde"
+metafile = true
+
+[[files]]
+file = "mods/ziplines-rezipped.pw.toml"
+hash = "6445b98e4e5bcffcef836353b164ed6c34062daafa6d04c59965067000851d1b"
 metafile = true
