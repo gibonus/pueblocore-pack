@@ -5,6 +5,10 @@ file = "config/artifacts/general.toml"
 hash = "f6370364744a145574aa242893952d08e176d54fadafb4544a955de9d54cf6dd"
 
 [[files]]
+file = "config/connectiblechains.json"
+hash = "fd4c41c89b377e116b930a7f77a6109b97543742623828226981ba2c99d820a4"
+
+[[files]]
 file = "config/immersive_paintings/common_config.toml"
 hash = "0b666b8420d9b4cdde5d171a52f795452267367f13977bdbcab3766c0767a92a"
 
@@ -19,6 +23,10 @@ hash = "0b0e71c929b16599faf4832f62af529d840483ac7c1f975f56088415154a249c"
 [[files]]
 file = "config/twilightforest-common.toml"
 hash = "cd57ae01a4257e47a5c38fe3c305f8a93699c2c6b435f65e7933bd587f273a68"
+
+[[files]]
+file = "config/zipline.json"
+hash = "220b92e436e4bb2326bd69dccbc96951d36da8d7fc210645c6103b4697b654bc"
 
 [[files]]
 file = "defaultconfigs/sophisticatedbackpacks-server.toml"
@@ -260,8 +268,8 @@ hash = "232ed0efcbdd96c2c5b7d8e760eea930f45753ac2244cedba6c06f9e033fe701"
 metafile = true
 
 [[files]]
-file = "mods/pueblocore-0.24.0.jar"
-hash = "41efa0a3a2392594804a0d6540302f66323a57686af3975c26b3edbaaa3f9ef4"
+file = "mods/pueblocore-0.24.1.jar"
+hash = "70fbc5325bbbb8e05cfde00e07dca9d89165c7193d81b6909053356fd44400ba"
 
 [[files]]
 file = "mods/reconnectible-chains.pw.toml"
