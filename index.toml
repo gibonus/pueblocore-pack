@@ -133,6 +133,11 @@ hash = "609881b9b709e2ecd82dd7c8ca00d2a249374832d6417be0dbb1c85f6c1f2d32"
 metafile = true
 
 [[files]]
+file = "mods/exdeorum.pw.toml"
+hash = "1c26e78328eb345bac9416b06b3283cd3c72729351efdd77349dd6c509e69a50"
+metafile = true
+
+[[files]]
 file = "mods/farmers-delight.pw.toml"
 hash = "97347efd9e808841d72fe3599da8a11add8422e97f89ae1c85cdfc0acfa18f96"
 metafile = true
@@ -268,8 +273,8 @@ hash = "232ed0efcbdd96c2c5b7d8e760eea930f45753ac2244cedba6c06f9e033fe701"
 metafile = true
 
 [[files]]
-file = "mods/pueblocore-0.24.2.jar"
-hash = "21239c3506a16ea027372d872983a4b878dfca41f1a7a4cd993a7dccd46bf91a"
+file = "mods/pueblocore-0.25.0.jar"
+hash = "e75943098f6bcdd569c8f2e357a136e06e9cc29b4208f648e5c6f0981b0aaf27"
 
 [[files]]
 file = "mods/reconnectible-chains.pw.toml"
