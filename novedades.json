@@ -1,5 +1,10 @@
 [
     {
+        "date":  "2026-12-16",
+        "title":  "Actualización 0.1.46",
+        "body":  "Correcciones y ajustes menores. Hace falta actualizar para entrar."
+    },
+    {
         "date":  "2026-12-14",
         "title":  "Actualización 0.1.45",
         "body":  "Juicios: con el juez conectado, el jurado vota y el juez dicta el veredicto (si no decide en 1 minuto, vale lo que votó el jurado). El juez puede traer al acusado a la sala. Los paneles abiertos se actualizan solos en cada fase. El Heraldo tiene una nueva sección de Breves. Al reaparecer, los objetos que se conservan al morir vuelven a sus huecos de accesorios. Arreglado un fallo que podía echar del servidor por «volar»."
