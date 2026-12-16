@@ -273,8 +273,8 @@ hash = "232ed0efcbdd96c2c5b7d8e760eea930f45753ac2244cedba6c06f9e033fe701"
 metafile = true
 
 [[files]]
-file = "mods/pueblocore-0.25.0.jar"
-hash = "e75943098f6bcdd569c8f2e357a136e06e9cc29b4208f648e5c6f0981b0aaf27"
+file = "mods/pueblocore-0.25.1.jar"
+hash = "e78f45edba307f7522e18155f6b362f84a2f961533a77e559cbad965c10dd8fd"
 
 [[files]]
 file = "mods/reconnectible-chains.pw.toml"
