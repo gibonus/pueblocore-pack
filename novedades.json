@@ -1,6 +1,11 @@
 [
     {
         "date":  "2026-12-16",
+        "title":  "Actualización 0.1.47",
+        "body":  "Correcciones y ajustes menores. Hace falta actualizar para entrar."
+    },
+    {
+        "date":  "2026-12-16",
         "title":  "Actualización 0.1.46",
         "body":  "Correcciones y ajustes menores. Hace falta actualizar para entrar."
     },
